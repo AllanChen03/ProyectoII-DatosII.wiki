@@ -34,9 +34,19 @@ La conexión entre el control y programa se crea con una librería llamada seria
 ***
 
 
-**Conclusiones**
-
-***
 
 **Referencias**
 
+Shojaei, A. M. (2021, 19 junio). Interfacing 4×3 Membrane Matrix Keypad with Arduino. Electropeak. https://electropeak.com/learn/interfacing-4x3-membrane-matrix-keypad-with-arduino/
+
+Encender un LED con Arduino. (2021, 8 junio). Luis Llamas. https://www.luisllamas.es/encender-un-led-con-arduino/
+
+GeeksforGeeks. (2022, 14 septiembre). Introduction to Backtracking - Data Structure and Algorithm Tutorials. https://www.geeksforgeeks.org/introduction-to-backtracking-data-structure-and-algorithm-tutorials/
+
+https://www.geeksforgeeks.org/introduction-to-backtracking-data-structure-and-algorithm-tutorials/
+
+Qt Wiki. (s. f.). https://wiki.qt.io/Main
+
+Comunicación serial Arduino - Qt (Parte 1 - Escritura desde Qt). (2019, 20 noviembre). [Vídeo]. YouTube. https://www.youtube.com/watch?v=PpkPZjEDgUw
+
+***
