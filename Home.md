@@ -1,22 +1,29 @@
 **Documentacion Proyecto II Algoritmos y Estructuras de Datos II**
 
+**Checkers**
+
 **Li Hao Allan Chen Liang-2019049482** /
 **Allan Ruben Prieto Badilla-2021032988**
+
+**Profesor: Leonardo Araya Martinez**
 
 ***
 
 **Introducción**
 
-Para el presente proyecto, se desarrolla un juego llamado "checkers" o damas, programado en el lenguaje de C++. El principal objetivo del proyecto es poner en practica lo aprendido en el curso para desarrollar un juego, utilizando el algoritmo backtraking para que el rival se maneje con IA(Inteligencia Artificial) e intente ganarnos. Ademas, construir un control programado en arduino, para que el usuario pueda controlar las fichas.  
+Para el presente proyecto, se desarrolla un juego llamado "checkers" o damas, programado en el lenguaje de C++. El principal objetivo del proyecto es poner en práctica lo aprendido en el curso para desarrollar un juego, utilizando el algoritmo backtracking para que el rival se controle con IA (Inteligencia Artificial) e intente ganarnos. además, construir un control programado en Arduino, para que el usuario pueda controlar las fichas.
 
-Se crea una GUI(Interfaz Grafica) con la biblioteca grafica Qt version 5, en donde el usuario puede ver el tablero del juego y las damas. El tablero es una matriz que tiene un tamano de 8x8 y el usuario puede ver los numeros de las filas y las columnas para saber a que casilla se puede mover. Las fichas del jugador son de color negro y las del rival de color rojo. 
+El proyecto es programado en el sistema operativo Linux, con la distribución de Ubuntu. Para una mejor organización se utiliza el controlador de versiones para gestionar proyectos Azure DevOps, en donde dividimos el proyecto en tareas más pequeñas y tener un mejor control de errores a la hora de desarrollar el proyecto. También utilizamos el controlador de versiones Github, para trabajar en un espacio mas ordenado y tener un respaldo del código.
 
-Las reglas del juego son las reglas clasicas de las damas, cada jugador dispone de 12 fichas, las fichas se pueden mover una casilla en diagonal siempre para adelante y puede comer al tener una ficha rival en una casilla vecina diagonal. No se permite comer doble y tampoco es obligado comer. Al llegar una ficha al otro lado del tablero, la ficha pasa a ser una reina y puede moverse para arriba o para abajo siempre y cuando sea en diagonal. El juego finaliza cuando un jugador se queda sin fichas.
+Se crea una GUI (Interfaz Gráfica) con la biblioteca grafica Qt versión 5, en donde el usuario puede ver el tablero del juego y las damas. El tablero es una matriz que tiene un tamaño de 8x8 y el usuario puede ver los números de las filas y las columnas para saber a qué casilla se puede mover. Las fichas del jugador son de color negro y las del rival de color rojo.
 
-El juego se puede controlar con el teclado de la computadora o con un control keypad programado en arduino. Para construir el control se utilizaron keypads, jumpers, leds, arduino uno y una protoboard. El keypad tiene un tamano de 4x3 y tiene los siguientes valores: {1,2,3,4,5,6,7,8,9,*,0,#} que permiten al usuario elegir primero la fila a la que se quiere mover y luego la columna, con el boton "*" el jugador puede atacar y comerse una ficha del rival, al atacar se enciende una led de color azul que parpadea 10 veces. Si el rival le come una ficha al usuario entonces se enciende una led de color rojo que parpadea 10 veces.
+Las reglas del juego son las reglas clásicas de las damas, cada jugador dispone de 12 fichas, las fichas se pueden mover una casilla en diagonal siempre para adelante y puede comer al tener una ficha rival en una casilla vecina diagonal. No se permite comer doble y tampoco es obligado comer. Al llegar una ficha al otro lado del tablero, la ficha pasa a ser una reina y puede moverse para arriba o para abajo siempre y cuando sea en diagonal. El juego finaliza cuando un jugador se queda sin fichas.
 
-Para la inteligencia artificial del rival, se utiliza el algoritmo de backtraking, el cual va a buscar todas las combinaciones de movimientos posibles hasta encontrar y seleccionar el mejor movimiento, el algortimo va a verificar los movimientos disponibles y tendra de prioridad los movimientos en donde puede salvar una ficha o comer una ficha del usuario. 
+El juego se puede controlar con el teclado de la computadora o con un control keypad programado en Arduino. Para construir el control se utilizaron keypad, jumpers, leds, Arduino uno y una protoboard. El keypad tiene un tamaño de 4x3 y tiene los siguientes valores: {1,2,3,4,5,6,7,8,9,0,#} que permiten al usuario elegir primero la fila a la que se quiere mover y luego la columna, con el botón "*" el jugador puede atacar y comerse una ficha del rival, al atacar se enciende una led de color azul que parpadea 10 veces. Si el rival le come una ficha al usuario entonces se enciende un led de color rojo que parpadea 10 veces.
 
+Para la inteligencia artificial del rival, se utiliza el algoritmo de backtracking, el cual va a buscar todas las combinaciones de movimientos posibles hasta encontrar y seleccionar el mejor movimiento, el algoritmo va a verificar los movimientos disponibles y tendrá de prioridad los movimientos en donde puede salvar una ficha o comer una ficha del usuario.
+
+La conexión entre el control y programa se crea con una librería llamada serialport, que nos permite escribir información y enviarla al Arduino para el funcionamiento del control, se necesita esta librería porque las instrucciones del control están en un archivo .ino y el juego esta programado en un archivo .cpp.
 
 ***
 
