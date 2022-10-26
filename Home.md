@@ -43,10 +43,12 @@ Encender un LED con Arduino. (2021, 8 junio). Luis Llamas. https://www.luisllama
 
 GeeksforGeeks. (2022, 14 septiembre). Introduction to Backtracking - Data Structure and Algorithm Tutorials. https://www.geeksforgeeks.org/introduction-to-backtracking-data-structure-and-algorithm-tutorials/
 
-https://www.geeksforgeeks.org/introduction-to-backtracking-data-structure-and-algorithm-tutorials/
-
 Qt Wiki. (s. f.). https://wiki.qt.io/Main
 
 Comunicación serial Arduino - Qt (Parte 1 - Escritura desde Qt). (2019, 20 noviembre). [Vídeo]. YouTube. https://www.youtube.com/watch?v=PpkPZjEDgUw
+
+Ficha negra. (s. f.). pixelsquid. https://www.pixelsquid.com/png/checkers-piece-black-2278386872772203948?image=B06
+
+Ficha roja. (s. f.). pixelsquid. https://www.pixelsquid.com/png/checkers-piece-red-2537930667719661123?image=B02
 
 ***
