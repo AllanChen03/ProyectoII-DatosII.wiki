@@ -1,4 +1,4 @@
-**Documentacion Proyecto II Algoritmos y Estructuras de Datos II**
+**Documentación Proyecto II Algoritmos y Estructuras de Datos II**
 
 **Checkers**
 
