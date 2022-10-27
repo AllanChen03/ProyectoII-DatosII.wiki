@@ -34,7 +34,11 @@ La conexión entre el control y programa se crea con una librería llamada seria
 
 ***
 
+**Azure DevOps**
 
+![](https://github.com/AllanChen03/ProyectoII-DatosII/blob/main/Imagenes%20Proyecto/Azure.png)
+
+***
 
 **Referencias**
 
